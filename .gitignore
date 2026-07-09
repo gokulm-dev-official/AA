@@ -1,0 +1,42 @@
+# =========================
+# Python
+# =========================
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# =========================
+# Node.js
+# =========================
+**/node_modules/
+npm-debug.log*
+
+# React Build
+build/
+dist/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# LangChain / ChromaDB
+# =========================
+**/chroma.sqlite3
+**/data.txt
+
+# =========================
+# Logs
+# =========================
+*.log
